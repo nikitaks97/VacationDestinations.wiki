@@ -37,6 +37,7 @@ Run the docker container
 
 ![image](https://github.com/user-attachments/assets/cf22ca19-c769-4242-9890-a503ff2f44d6)
 
-![Uploading image.png…]()
+![image](https://github.com/user-attachments/assets/66dd0eff-4d84-4fe2-beef-dbbaa6f6baf7)
+
 
 
