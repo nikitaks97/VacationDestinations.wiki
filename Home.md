@@ -39,5 +39,8 @@ Run the docker container
 
 ![image](https://github.com/user-attachments/assets/66dd0eff-4d84-4fe2-beef-dbbaa6f6baf7)
 
+6. Deploy the application k8s cluster and access it using github actions
+
+![image](https://github.com/user-attachments/assets/5ba0281e-8ffa-41c1-945a-8b7d437f9c80)
 
 
